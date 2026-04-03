@@ -1,0 +1,87 @@
+/* Colors and fonts */
+body {
+	background-color: #B77466;
+	color: #CD2C58;
+	font-family: .pt-serif-regular {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+};
+	font-size: 17px;
+	font-weight: lighter;
+}
+
+h1, h2, h3 {
+	font-family: .bungee-regular {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+};
+}
+h1{
+	color:#134686;
+	font-family: Helvetica;
+	font-weight: 400;
+	letter-spacing: 10px;
+	font-size: 40px;
+	text-transform: uppercase;
+}
+h2{
+	color: #561530;
+	font-family: Courrier;
+	font-weight: 200;
+	font-size: 24px;
+	font-weight: lighter;
+}
+a {
+	font-family: 'Roboto', sans-serif;
+	text-decoration: none;
+	color: #CD2C58;
+	font-weight: 600;
+	font-size: 16px;
+}
+a:hover {
+	color: yellow;
+	text-decoration: underline;
+}
+
+.container{
+	weight: 700px;
+	margin: 10px;
+	text-align: center;
+}
+.header{
+	background-color: #ECD5BC;
+	padding: 20px;
+	margin: 30px;
+	border-top: 3px rosybrown;
+	border-right: 3px rosybrown;
+	border-bottom: 3px rosybrown;
+	border-left: 3px rosybrown;
+	border-radius: 50px;
+	box-shadow: 0 15px 35px rgba(50, 50, 93, 0.3);
+}
+
+.content{
+	background-color: #ECD5BC;
+	padding: 20px;
+	margin: 30px;
+	border-top: 3px rosybrown;
+	border-right: 3px rosybrown;
+	border-bottom: 3px rosybrown;
+	border-left: 3px rosybrown;
+	border-radius: 50px;
+	box-shadow: 0 15px 35px rgba(50, 50, 93, 0.3);
+}
+
+.footer{
+	background-color: #ECD5BC;
+	padding: 20px;
+	margin: 30px;
+	border-top: 3px rosybrown;
+	border-right: 3px rosybrown;
+	border-bottom: 3px rosybrown;
+	border-left: 3px rosybrown;
+	border-radius: 50px;
+	box-shadow: 0 15px 35px rgba(50, 50, 93, 0.3);
+}
